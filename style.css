@@ -1,0 +1,116 @@
+/* General Styles */
+body {
+  background-color: #f4f4f9;
+  display: flex;
+  font-family: sans-serif;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Produis */
+
+.Produits {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 10px;
+}
+
+.ajoute-panier {
+  background-color: #284fffcf;
+  border: none;
+  padding: 5px 10px;
+  color: white;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.prix {
+  color: green;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.produit-container {
+  border-radius: 10px;
+  background-color: white;
+  padding: 15px;
+  box-shadow: 1px 1px 10px 1px #80808084;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Panier */
+
+.Panier {
+  margin-top: 20px;
+  background-color: white;
+  box-shadow: 1px 1px 10px 1px #80808084;
+  padding: 10px;
+  border-radius: 10px;
+  border-top: 5px solid green;
+  width: 70%;
+}
+
+#Vider {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+}
+
+#panierlist {
+  padding: 0;
+  align-self: flex-start;
+}
+
+.panier-item {
+  align-items: flex-start;
+  padding: 0;
+}
+
+.panier-item-container {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  padding: 0px;
+  margin-bottom: 10px;
+}
+
+.buttons {
+  align-self: flex-end;
+}
+
+.decrease {
+  background-color: #ffb222;
+}
+
+.increase {
+  background-color: #27ff27;
+}
+
+.increase,
+.decrease {
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  width: 30px;
+  height: 30px;
+  font-weight: bold;
+  color: white;
+}
+
+#totale {
+  text-align: end;
+  font-weight: bold;
+  align-self: flex-end;
+}
